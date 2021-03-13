@@ -14,3 +14,4 @@ There are a number of ways in practice to minimise the number of documentation-i
 
 1. **Case insensitivity** - just about everything from routes to methods to variables should be treated case insensitively (unless specifically instructed to be case sensitive).
 2. **Aliases** - the CLI specifically has as many aliases as possible; the user shouldn't have to go find out whether it's `sapling create` or `sapling new` - both clearly show the **intent** of wanting to create a new project, so both should work.
+3. **Accept anything** - Sapling's methods and class constructors should strive to accept whatever input is given to them, and infer what to do with it from the type and number of parameters.

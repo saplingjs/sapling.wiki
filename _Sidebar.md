@@ -7,6 +7,6 @@
 
 **Design philosophy**
 
-- [[Speed of development|Speed]]
-- [[Intent, not syntax|Syntax]]
-- [[Everything is optional|Optional]]
+- [[Speed of development]]
+- [[Intent, not syntax]]
+- [[Everything is optional]]

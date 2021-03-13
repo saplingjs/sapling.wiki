@@ -10,3 +10,4 @@
 - [[Speed of development]]
 - [[Intent, not syntax]]
 - [[Everything is optional]]
+- [[Portability]]
